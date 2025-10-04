@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  font-family: "Quicksand", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kalam-regular {
+  font-family: "Kalam", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+p.custom-first-letter::first-letter {
+  font-family: 'Kalam', cursive;
+  font-weight: 400; /* or bold if you like */
+  font-style: normal;
+}
+
+
+.birthstone-regular {
+  font-family: "Birthstone", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.shadow-inner-black {
+  box-shadow: inset 0px 0px 40px rgba(0, 0, 0, 0.3);
+}
+
